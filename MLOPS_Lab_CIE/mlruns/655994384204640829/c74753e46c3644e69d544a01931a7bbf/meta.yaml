@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Prajwal Ganesh C/Internals_Basics/MLOPS_Lab_CIE/mlruns/655994384204640829/c74753e46c3644e69d544a01931a7bbf/artifacts
+end_time: 1777867165031
+entry_point_name: ''
+experiment_id: '655994384204640829'
+lifecycle_stage: active
+run_id: c74753e46c3644e69d544a01931a7bbf
+run_name: SVR
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777867164971
+status: 3
+tags: []
+user_id: Prajwal Ganesh C

@@ -1,0 +1,8 @@
+{
+  "health_endpoint": "/heartbeat",
+  "predict_endpoint": "/infer",
+  "port": 8000,
+  "health_response": {"status": "operational", "service": "TokenCost API"},
+  "test_input": {"model_params_billions": 48.9, "prompt_tokens": 1982, "batch_size": 21, "gpu_memory_gb": 39},
+  "prediction": 296.89647606383636
+}

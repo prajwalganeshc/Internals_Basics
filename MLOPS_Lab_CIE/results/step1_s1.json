@@ -1,0 +1,18 @@
+{
+    "experiment_name": "tokencost-tokens-per-second",
+    "models": [
+        {
+            "name": "SVR",
+            "mae": 84.78465967686691,
+            "rmse": 98.18425771385125
+        },
+        {
+            "name": "RandomForest",
+            "mae": 75.57756000000006,
+            "rmse": 98.87818921347616
+        }
+    ],
+    "best_model": "SVR",
+    "best_metric_name": "rmse",
+    "best_metric_value": 98.18425771385125
+}

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Prajwal Ganesh C/Internals_Basics/MLOPS_Lab_CIE/mlruns/655994384204640829/6a5347ececcd4044a677cd46c5e67d04/artifacts
+end_time: 1777868005936
+entry_point_name: ''
+experiment_id: '655994384204640829'
+lifecycle_stage: active
+run_id: 6a5347ececcd4044a677cd46c5e67d04
+run_name: tuning-tokencost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777867997104
+status: 3
+tags: []
+user_id: Prajwal Ganesh C

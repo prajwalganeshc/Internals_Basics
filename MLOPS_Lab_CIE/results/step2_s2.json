@@ -1,0 +1,13 @@
+{
+    "search_type": "grid",
+    "n_folds": 3,
+    "total_trials": 18,
+    "best_params": {
+        "C": 10,
+        "epsilon": 0.1,
+        "kernel": "linear"
+    },
+    "best_mae": 40.33727631261125,
+    "best_cv_mae": 1119.2519301491807,
+    "parent_run_name": "tuning-tokencost"
+}

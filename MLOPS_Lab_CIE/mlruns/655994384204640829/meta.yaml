@@ -1,0 +1,8 @@
+artifact_location: file:C:/Users/Prajwal Ganesh C/Internals_Basics/MLOPS_Lab_CIE/mlruns/655994384204640829
+creation_time: 1777867163980
+experiment_id: '655994384204640829'
+last_update_time: 1777867163980
+lifecycle_stage: active
+name: tokencost-tokens-per-second
+trace_location: null
+workspace: default
